@@ -1,6 +1,6 @@
 # Welcome to the _converterservices_ project wiki
 
-[JavaDoc](https://MarkusWb.github.io/converterservices/)
+[JavaDoc](https://MarkusWb.github.io/converterservices/index.html)
 
 ## Scenarios of use
 
