@@ -6,7 +6,7 @@ Starting with version 1.0.0, all passwords in pipeline definitions, XML and code
 * Copy the created files `privateKey` and `publicKey` into the directory `src/main/resources/de/axxepta/converterservices/security`.
 * Rebuild the project.
 
-Now you can encrypt password by calling the class `de.axxepta.converterservices.security.RSAKeyPairGenerator.RSACryptor` with password as parameter, like
+Now you can encrypt password by calling the class `de.axxepta.converterservices.security.RSACryptor` with password as parameter, like
 
 > `java -cp "converterservices-1.0.0-all.jar;." de.axxepta.converterservices.security.RSACryptor unencryptedPassword`
 
